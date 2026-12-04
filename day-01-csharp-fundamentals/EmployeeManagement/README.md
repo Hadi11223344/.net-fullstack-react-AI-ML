@@ -1,9 +1,9 @@
 # Day 01 — C# Fundamentals & Employee Management CLI
 
 ## Overview
-This project is a console-based Employee Management System built using C# and .NET as part of my 20-Day Software Engineering Bootcamp at Texense.
+This project is a console-based Employee Management System built using C# and .NET as part of my personal 20-Day Software Engineering Learning Journey.
 
-The goal was to strengthen C# fundamentals and practice object-oriented programming through a practical mini-project.
+The objective was to strengthen my understanding of C# fundamentals and apply core programming concepts through a practical project.
 
 ## Features
 - Add new employees
@@ -19,13 +19,13 @@ The goal was to strengthen C# fundamentals and practice object-oriented programm
 - C# syntax and data types
 - Classes, objects, properties, and methods
 - Object-oriented programming
-- Collections and List<T>
+- Collections and `List<T>`
 - Loops and conditional statements
 - LINQ queries
 - Exception handling
 - String interpolation
 - Nullable types
-- Console-based menu-driven applications
+- Menu-driven console applications
 
 ## Technologies
 - C#
@@ -35,17 +35,20 @@ The goal was to strengthen C# fundamentals and practice object-oriented programm
 
 ## How to Run
 
-Make sure the .NET SDK is installed.
+Ensure the .NET SDK is installed.
 
 ```bash
 dotnet build
 dotnet run
 ```
 
-## Learning Outcome
-Built a functional CLI application while strengthening my understanding of C# fundamentals, object-oriented design, and basic application logic.
+## Learning Outcomes
+- Applied C# fundamentals in a practical application.
+- Practiced object-oriented programming and data management.
+- Used collections and LINQ to manipulate employee records.
+- Developed a structured, menu-driven console application.
 
-## Bootcamp Progress
+## Learning Journey Progress
 - [x] Day 01 — C# Fundamentals & Employee Management CLI
 - [ ] Day 02 — Advanced C# & OOP
 - [ ] Day 03 — Async Programming & HTTP
@@ -53,4 +56,4 @@ Built a functional CLI application while strengthening my understanding of C# fu
 
 ---
 
-*Part of my 20-Day Software Engineering Bootcamp at Texense.*
+*Part of my personal 20-Day Software Engineering Learning Journey.*
